@@ -431,24 +431,19 @@ export function renderExerciseProgressChart(
 
   const containerW = Math.max(300, Math.floor(container.clientWidth || 720));
   const isMobile = window.innerWidth <= 720 || containerW < 520;
-  const count = sessions.length;
 
-  // On mobile: render at true 1:1 CSS pixels with ~4.5 sessions visible across the width
-  // so the chart is tall, bold, and effortless to read, and horizontally scrollable for older sessions.
+  // On mobile, show the latest 5 sessions so the entire chart fits cleanly on 1 screen with no horizontal scrolling.
+  const visibleSessions = isMobile && sessions.length > 5 ? sessions.slice(-5) : sessions;
+  const count = visibleSessions.length;
+
   const pad = isMobile
-    ? { top: 28, right: 48, bottom: 48, left: 46 }
-    : { top: 28, right: 64, bottom: 48, left: 58 };
+    ? { top: 28, right: 48, bottom: 46, left: 46 }
+    : { top: 28, right: 64, bottom: 46, left: 58 };
 
-  const visiblePlotW = Math.max(200, containerW - pad.left - pad.right);
-  const targetColsVisible = isMobile ? 4.5 : Math.min(10, Math.max(5, count));
-  const minColW = isMobile ? visiblePlotW / targetColsVisible : Math.max(68, visiblePlotW / 10);
-  const neededPlotW = Math.max(visiblePlotW, count * minColW);
-
-  const W = Math.round(pad.left + neededPlotW + pad.right);
+  const W = containerW;
   const H = isMobile ? 330 : 380;
   const plotW = W - pad.left - pad.right;
   const plotH = H - pad.top - pad.bottom;
-  const isScrollable = W > containerW + 4;
 
   const isBodyweightOnly = sessions.every((s) => s.tonnage <= 0);
   const muscleColor = getMuscleColor(primaryMuscle);
@@ -469,14 +464,14 @@ export function renderExerciseProgressChart(
 
   // Left axis (Volume or Sets)
   const leftVals = [];
-  sessions.forEach((s) => {
+  visibleSessions.forEach((s) => {
     if (showExercise) leftVals.push(getExVol(s));
     if (showMuscleDay) leftVals.push(getMuscleVol(s));
   });
   const maxLeft = niceMax(Math.max(...leftVals, 1) * 1.12);
 
   // Right axis (Relative Strength Ratio)
-  const ratioVals = sessions.map(getRatio).filter((v) => v !== null && Number.isFinite(v) && v > 0);
+  const ratioVals = visibleSessions.map(getRatio).filter((v) => v !== null && Number.isFinite(v) && v > 0);
   const hasRatio = showRatio && ratioVals.length > 0;
   const minRatioRaw = hasRatio ? Math.min(...ratioVals) : 0;
   const maxRatioRaw = hasRatio ? Math.max(...ratioVals) : 1;
@@ -487,7 +482,7 @@ export function renderExerciseProgressChart(
   const spanRatio = Math.max(0.1, maxRatio - minRatio);
 
   // Bodyweight overlay scale (dedicated visual band spanning 18%..82% of plot height so small kg changes remain readable)
-  const bwVals = sessions.map((s) => s.weeklyAvgWeight).filter((v) => v !== null && Number.isFinite(v) && v > 0);
+  const bwVals = visibleSessions.map((s) => s.weeklyAvgWeight).filter((v) => v !== null && Number.isFinite(v) && v > 0);
   const hasWeight = showWeight && bwVals.length > 0;
   const minBw = hasWeight ? Math.min(...bwVals) : 0;
   const maxBw = hasWeight ? Math.max(...bwVals) : 1;
@@ -535,16 +530,16 @@ export function renderExerciseProgressChart(
 
   const stepX = plotW / count;
   const outerBarW = isMobile
-    ? Math.min(44, Math.max(24, stepX * 0.64))
+    ? Math.min(40, Math.max(22, stepX * 0.64))
     : Math.min(50, Math.max(20, stepX * 0.6));
-  const innerBarW = Math.min(30, Math.max(14, outerBarW * 0.6));
-  const labelEvery = isScrollable ? 1 : count > 9 ? Math.ceil(count / 7) : 1;
+  const innerBarW = Math.min(28, Math.max(13, outerBarW * 0.6));
+  const labelEvery = count > 9 ? Math.ceil(count / 7) : 1;
 
   let barsSvg = '';
   const ratioPts = [];
   const bwPts = [];
 
-  sessions.forEach((s, i) => {
+  visibleSessions.forEach((s, i) => {
     const cx = pad.left + stepX * i + stepX / 2;
 
     if (showMuscleDay) {
@@ -568,13 +563,6 @@ export function renderExerciseProgressChart(
               width="${wBar.toFixed(1)}" height="${Math.max(0, eh).toFixed(1)}"
               rx="4" class="ex-vol-bar" />
       `;
-      if (isMobile && ev > 0 && eh >= 18) {
-        barsSvg += `
-          <text x="${cx.toFixed(1)}" y="${(ey + 13).toFixed(1)}" text-anchor="middle" class="bar-val-tag">
-            ${escapeHtml(formatCompactVolume(ev, isBodyweightOnly ? 'sets' : 'tonnage', unit))}
-          </text>
-        `;
-      }
     }
 
     const rVal = getRatio(s);
@@ -626,7 +614,7 @@ export function renderExerciseProgressChart(
 
   // Interactive hit columns + X labels
   let hitsSvg = '';
-  sessions.forEach((s, i) => {
+  visibleSessions.forEach((s, i) => {
     const cx = pad.left + stepX * i + stepX / 2;
     const showLbl = i % labelEvery === 0 || i === count - 1;
     const hasNote = Boolean(s.comment);
@@ -645,8 +633,8 @@ export function renderExerciseProgressChart(
   });
 
   container.innerHTML = `
-    <div class="svg-chart-wrap ${isScrollable ? 'scrollable' : ''}">
-      <svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" style="width:${W}px; height:${H}px; max-width:none;" class="chart-svg" role="img" aria-label="Exercise progress, muscle day volume, bodyweight, and strength ratio">
+    <div class="svg-chart-wrap">
+      <svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" class="chart-svg" role="img" aria-label="Exercise progress, muscle day volume, bodyweight, and strength ratio">
         <defs>
           <linearGradient id="exVolBarGrad" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.95" />
@@ -660,19 +648,12 @@ export function renderExerciseProgressChart(
         ${hitsSvg}
       </svg>
     </div>
-    ${isScrollable ? `<div class="scroll-hint">← Swipe chart to view earlier sessions (${count} total)</div>` : ''}
   `;
-
-  // Auto-scroll to the rightmost (latest) sessions when horizontally scrollable
-  const scrollWrap = container.querySelector('.svg-chart-wrap.scrollable');
-  if (scrollWrap) {
-    scrollWrap.scrollLeft = scrollWrap.scrollWidth;
-  }
 
   const tooltip = setupTooltip(container);
   container.querySelectorAll('.chart-hit-group').forEach((g) => {
     const idx = Number(g.dataset.idx);
-    const s = sessions[idx];
+    const s = visibleSessions[idx];
     const showFor = (evt) => {
       const point = evt.touches ? evt.touches[0] : evt;
       const setsStr = s.sets.map(formatSetLabel).join(', ');

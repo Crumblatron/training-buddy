@@ -498,7 +498,7 @@ function renderExercisesView(analytics) {
         ${exercises
           .map(
             (ex) =>
-              `<option value="${escapeHtml(ex.id)}" ${ex.id === state.selectedExerciseId ? 'selected' : ''}>${escapeHtml(ex.name)} (${escapeHtml(ex.primaryMuscles.join(', '))} · ${ex.sessions.length}×)</option>`
+              `<option value="${escapeHtml(ex.id)}" ${ex.id === state.selectedExerciseId ? 'selected' : ''}>${escapeHtml(ex.name)}</option>`
           )
           .join('')}
       </select>
