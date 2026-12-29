@@ -1,4 +1,4 @@
-const CACHE_NAME = 'training-buddy-v6';
+const CACHE_NAME = 'training-buddy-v7';
 const APP_SHELL = [
   './',
   './index.html',
@@ -17,7 +17,18 @@ const APP_SHELL = [
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_SHELL)).then(() => self.skipWaiting())
+    caches
+      .open(CACHE_NAME)
+      .then((cache) =>
+        Promise.all(
+          APP_SHELL.map((url) =>
+            fetch(new Request(url, { cache: 'reload' }))
+              .then((res) => (res.ok ? cache.put(url, res) : null))
+              .catch(() => null)
+          )
+        )
+      )
+      .then(() => self.skipWaiting())
   );
 });
 
@@ -35,32 +46,17 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Network-first for JSON data so newly pushed workouts show up immediately when online,
-  // with automatic offline fallback to cache.
-  if (url.pathname.endsWith('.json')) {
-    event.respondWith(
-      fetch(event.request)
-        .then((res) => {
-          const clone = res.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
-          return res;
-        })
-        .catch(() => caches.match(event.request))
-    );
-    return;
-  }
-
-  // Stale-while-revalidate for app shell assets
+  // Network-first (bypassing stale HTTP cache) for all app files and data so
+  // every push to GitHub Pages appears immediately when online, with offline fallback.
   event.respondWith(
-    caches.match(event.request).then((cached) => {
-      const networkFetch = fetch(event.request)
-        .then((res) => {
+    fetch(event.request, { cache: 'no-cache' })
+      .then((res) => {
+        if (res && res.ok) {
           const clone = res.clone();
           caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
-          return res;
-        })
-        .catch(() => cached);
-      return cached || networkFetch;
-    })
+        }
+        return res;
+      })
+      .catch(() => caches.match(event.request))
   );
 });
