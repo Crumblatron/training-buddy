@@ -429,7 +429,7 @@ export function renderExerciseProgressChart(
     return;
   }
 
-  const containerW = Math.max(300, Math.floor(container.clientWidth || 720));
+  const containerW = Math.max(220, Math.floor(container.clientWidth || 720));
   const isMobile = window.innerWidth <= 720 || containerW < 520;
 
   // On mobile, show the latest 5 sessions so the entire chart fits cleanly on 1 screen with no horizontal scrolling.
@@ -634,7 +634,7 @@ export function renderExerciseProgressChart(
 
   container.innerHTML = `
     <div class="svg-chart-wrap">
-      <svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" class="chart-svg" role="img" aria-label="Exercise progress, muscle day volume, bodyweight, and strength ratio">
+      <svg viewBox="0 0 ${W} ${H}" class="chart-svg" role="img" aria-label="Exercise progress, muscle day volume, bodyweight, and strength ratio">
         <defs>
           <linearGradient id="exVolBarGrad" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.95" />

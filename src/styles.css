@@ -46,6 +46,7 @@ body {
   -webkit-font-smoothing: antialiased;
   line-height: 1.5;
   min-height: 100dvh;
+  overflow-x: clip;
 }
 
 button,
@@ -332,12 +333,18 @@ textarea {
   gap: 16px;
 }
 
+.grid-2 > *,
+.exercise-layout > * {
+  min-width: 0;
+}
+
 .card {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 18px 20px;
   margin-bottom: 16px;
+  min-width: 0;
 }
 
 .card-header {
@@ -366,16 +373,17 @@ textarea {
 .chart-container {
   position: relative;
   width: 100%;
+  min-width: 0;
 }
 
 .svg-chart-wrap {
   width: 100%;
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
+  overflow: hidden;
 }
 
 .chart-svg {
   width: 100%;
+  max-width: 100%;
   height: auto;
   display: block;
 }
@@ -493,7 +501,10 @@ textarea {
 
 .chart-tooltip {
   position: absolute;
+  left: 0;
+  top: 0;
   pointer-events: none;
+  visibility: hidden;
   opacity: 0;
   transform: translateY(4px);
   transition: opacity 0.12s, transform 0.12s;
@@ -509,6 +520,7 @@ textarea {
 }
 
 .chart-tooltip.visible {
+  visibility: visible;
   opacity: 1;
   transform: translateY(0);
 }
