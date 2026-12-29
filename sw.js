@@ -1,4 +1,4 @@
-const CACHE_NAME = 'training-buddy-v4';
+const CACHE_NAME = 'training-buddy-v5';
 const APP_SHELL = [
   './',
   './index.html',

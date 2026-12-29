@@ -413,7 +413,25 @@ function renderExercisesView(analytics) {
             </div>
           </div>
 
-          <div class="kpi-grid" style="margin-bottom:14px">
+          <div class="pill-bar">
+            <button class="muscle-pill ${state.exShowExercise ? 'active' : ''}" data-ex-series="exShowExercise" style="--pill-color:#38bdf8">
+              <span class="swatch" style="background:#38bdf8"></span>Exercise Volume
+            </button>
+            <button class="muscle-pill ${state.exShowMuscleDay ? 'active' : ''}" data-ex-series="exShowMuscleDay" style="--pill-color:${muscleColor}">
+              <span class="swatch" style="background:${muscleColor}"></span>${escapeHtml(primaryMuscle)} Day Total
+            </button>
+            <button class="muscle-pill ${state.exShowRatio ? 'active' : ''}" data-ex-series="exShowRatio" style="--pill-color:#34d399">
+              <span class="swatch" style="background:#34d399"></span>Strength / BW Ratio
+            </button>
+            <button class="muscle-pill ${state.exShowWeight ? 'active' : ''}" data-ex-series="exShowWeight" style="--pill-color:#f59e0b">
+              <span class="swatch" style="background:#f59e0b"></span>Weekly Avg Weight
+            </button>
+          </div>
+
+          <div id="exercise-progress-chart" class="chart-container"></div>
+          <p class="card-subtitle" style="margin-top:8px; margin-bottom:16px">Tap or hover any session to inspect sets, full ${escapeHtml(primaryMuscle)} day volume, weekly average weight, and comments (amber ring).</p>
+
+          <div class="kpi-grid" style="margin-bottom:0">
             <div class="kpi-card">
               <div class="kpi-label">Latest Strength / BW</div>
               <div class="kpi-value">${escapeHtml(ratioFmt(latestRatio))}</div>
@@ -435,24 +453,6 @@ function renderExercisesView(analytics) {
               <div class="kpi-sub">${topWeight > 0 ? `Top weight: ${formatNumber(topWeight, 1)} ${escapeHtml(unit)}` : `${escapeHtml(formatFullDate(latest.date))}`}</div>
             </div>
           </div>
-
-          <div class="pill-bar">
-            <button class="muscle-pill ${state.exShowExercise ? 'active' : ''}" data-ex-series="exShowExercise" style="--pill-color:#38bdf8">
-              <span class="swatch" style="background:#38bdf8"></span>Exercise Volume
-            </button>
-            <button class="muscle-pill ${state.exShowMuscleDay ? 'active' : ''}" data-ex-series="exShowMuscleDay" style="--pill-color:${muscleColor}">
-              <span class="swatch" style="background:${muscleColor}"></span>${escapeHtml(primaryMuscle)} Day Total
-            </button>
-            <button class="muscle-pill ${state.exShowRatio ? 'active' : ''}" data-ex-series="exShowRatio" style="--pill-color:#34d399">
-              <span class="swatch" style="background:#34d399"></span>Strength / BW Ratio
-            </button>
-            <button class="muscle-pill ${state.exShowWeight ? 'active' : ''}" data-ex-series="exShowWeight" style="--pill-color:#f59e0b">
-              <span class="swatch" style="background:#f59e0b"></span>Weekly Avg Weight
-            </button>
-          </div>
-
-          <div id="exercise-progress-chart" class="chart-container"></div>
-          <p class="card-subtitle" style="margin-top:8px">Tap or hover any session to inspect sets, full ${escapeHtml(primaryMuscle)} day volume, weekly average weight, and comments (amber ring).</p>
         </div>
 
         <div class="card">
@@ -492,6 +492,17 @@ function renderExercisesView(analytics) {
   }
 
   return `
+    <div class="mobile-exercise-picker">
+      <label class="picker-label" for="mobile-ex-select">Exercise</label>
+      <select id="mobile-ex-select" class="mobile-select">
+        ${exercises
+          .map(
+            (ex) =>
+              `<option value="${escapeHtml(ex.id)}" ${ex.id === state.selectedExerciseId ? 'selected' : ''}>${escapeHtml(ex.name)} (${escapeHtml(ex.primaryMuscles.join(', '))} · ${ex.sessions.length}×)</option>`
+          )
+          .join('')}
+      </select>
+    </div>
     <div class="exercise-layout">
       <div class="exercise-sidebar">
         <input type="search" id="exercise-search" class="search-input" placeholder="Search exercises or muscles..." value="${escapeHtml(state.exerciseSearch)}" />
@@ -787,6 +798,11 @@ function bindEvents(analytics) {
     });
   }
 
+  document.getElementById('mobile-ex-select')?.addEventListener('change', (e) => {
+    state.selectedExerciseId = e.target.value;
+    render();
+  });
+
   document.querySelectorAll('[data-select-ex]').forEach((btn) => {
     btn.addEventListener('click', () => {
       state.selectedExerciseId = btn.dataset.selectEx;
@@ -937,6 +953,14 @@ async function boot() {
   document.getElementById('theme-toggle')?.addEventListener('click', toggleTheme);
   document.querySelectorAll('[data-tab]').forEach((btn) => {
     btn.addEventListener('click', () => setTab(btn.dataset.tab));
+  });
+
+  let resizeTimer;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => {
+      if (state.workoutsData) render();
+    }, 150);
   });
 
   try {
