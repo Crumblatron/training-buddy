@@ -1,0 +1,322 @@
+{
+  "muscleGroups": [
+    "Chest",
+    "Back",
+    "Shoulders",
+    "Quads",
+    "Hamstrings",
+    "Glutes",
+    "Adductors",
+    "Abductors",
+    "Biceps",
+    "Triceps",
+    "Calves",
+    "Core"
+  ],
+  "exercises": [
+    {
+      "id": "bench-press",
+      "name": "Bench Press",
+      "aliases": ["Bänk", "Bänkpress", "Bench press", "Flat bench", "BB bench", "Barbell bench press"],
+      "primaryMuscles": ["Chest"],
+      "secondaryMuscles": ["Triceps", "Shoulders"],
+      "equipment": "Barbell"
+    },
+    {
+      "id": "incline-db-press",
+      "name": "Incline DB Press",
+      "aliases": ["Incline DB", "Incline DB press", "Incline dumbbell press"],
+      "primaryMuscles": ["Chest"],
+      "secondaryMuscles": ["Shoulders", "Triceps"],
+      "equipment": "Dumbbell"
+    },
+    {
+      "id": "pec-deck",
+      "name": "Pec Deck",
+      "aliases": ["Pec dec", "Pec deck", "Machine fly"],
+      "primaryMuscles": ["Chest"],
+      "secondaryMuscles": ["Shoulders"],
+      "equipment": "Machine"
+    },
+    {
+      "id": "cable-fly",
+      "name": "Cable Flyes",
+      "aliases": ["Hörn flyes", "Hörn ✓ flyes", "Cable fly", "Cable flyes", "Chest fly"],
+      "primaryMuscles": ["Chest"],
+      "secondaryMuscles": ["Shoulders"],
+      "equipment": "Cable"
+    },
+    {
+      "id": "db-fly",
+      "name": "Dumbbell Fly",
+      "aliases": ["DB fly", "Dumbbell fly", "DB flyes"],
+      "primaryMuscles": ["Chest"],
+      "secondaryMuscles": ["Shoulders"],
+      "equipment": "Dumbbell"
+    },
+    {
+      "id": "db-shoulder-press",
+      "name": "DB Shoulder Press",
+      "aliases": ["DB Shoulder", "DB shoulder press", "Dumbbell shoulder press"],
+      "primaryMuscles": ["Shoulders"],
+      "secondaryMuscles": ["Triceps"],
+      "equipment": "Dumbbell"
+    },
+    {
+      "id": "overhead-press",
+      "name": "Overhead Press",
+      "aliases": ["OHP", "Shoulder press", "Military press"],
+      "primaryMuscles": ["Shoulders"],
+      "secondaryMuscles": ["Triceps"],
+      "equipment": "Barbell"
+    },
+    {
+      "id": "cable-lateral-raise",
+      "name": "Cable Lateral Raise",
+      "aliases": ["Rope lat delt", "Lat delt", "Lat delt (Kant)", "Lat raise", "laterar delt", "Cable lat raise", "Lateral raise", "DB lateral raise", "Side raise"],
+      "primaryMuscles": ["Shoulders"],
+      "secondaryMuscles": [],
+      "equipment": "Cable"
+    },
+    {
+      "id": "rear-delt-fly-db",
+      "name": "Rear Delt Fly (DB)",
+      "aliases": ["Rear delt fly/DB", "Rear delt DB", "Rear delt", "Rear delt fly", "DB rear delt fly"],
+      "primaryMuscles": ["Shoulders"],
+      "secondaryMuscles": ["Back"],
+      "equipment": "Dumbbell"
+    },
+    {
+      "id": "face-pull",
+      "name": "Face Pull",
+      "aliases": ["Facepulls", "Face pull", "Cable face pull", "Rear delt pull"],
+      "primaryMuscles": ["Shoulders"],
+      "secondaryMuscles": ["Back"],
+      "equipment": "Cable"
+    },
+    {
+      "id": "pullup",
+      "name": "Pull-up",
+      "aliases": ["Pullup", "Pull-ups", "Chins"],
+      "primaryMuscles": ["Back"],
+      "secondaryMuscles": ["Biceps"],
+      "equipment": "Bodyweight"
+    },
+    {
+      "id": "machine-row",
+      "name": "Machine Row",
+      "aliases": ["Machine row", "Seated machine row"],
+      "primaryMuscles": ["Back"],
+      "secondaryMuscles": ["Biceps"],
+      "equipment": "Machine"
+    },
+    {
+      "id": "barbell-row",
+      "name": "Barbell Row",
+      "aliases": ["BB row", "Bent over row", "Pendlay row"],
+      "primaryMuscles": ["Back"],
+      "secondaryMuscles": ["Biceps", "Hamstrings"],
+      "equipment": "Barbell"
+    },
+    {
+      "id": "lat-pulldown",
+      "name": "Lat Pulldown",
+      "aliases": ["Latsdrag", "Latsdrag maskin", "Pulldown", "Wide grip pulldown"],
+      "primaryMuscles": ["Back"],
+      "secondaryMuscles": ["Biceps"],
+      "equipment": "Cable"
+    },
+    {
+      "id": "seated-cable-row",
+      "name": "Seated Cable Row",
+      "aliases": ["Cable row", "Seated row"],
+      "primaryMuscles": ["Back"],
+      "secondaryMuscles": ["Biceps"],
+      "equipment": "Cable"
+    },
+    {
+      "id": "dorian-deadlift",
+      "name": "Dorian Deadlift",
+      "aliases": ["Dorian deadlift", "Dorian", "Rack pull"],
+      "primaryMuscles": ["Back"],
+      "secondaryMuscles": ["Hamstrings", "Glutes"],
+      "equipment": "Barbell"
+    },
+    {
+      "id": "t-bar-squat",
+      "name": "T-Bar Squat",
+      "aliases": ["T-bar squat", "Landmine squat"],
+      "primaryMuscles": ["Quads"],
+      "secondaryMuscles": ["Glutes", "Hamstrings"],
+      "equipment": "Barbell"
+    },
+    {
+      "id": "cbum-lunges",
+      "name": "Cbum Lunges",
+      "aliases": ["Cbum utfall", "Cbum", "Cbum lunges", "Utfall"],
+      "primaryMuscles": ["Quads"],
+      "secondaryMuscles": ["Glutes"],
+      "equipment": "Dumbbell"
+    },
+    {
+      "id": "sled",
+      "name": "Sled",
+      "aliases": ["Släde", "Sled", "Sled push"],
+      "primaryMuscles": ["Quads"],
+      "secondaryMuscles": ["Glutes", "Calves"],
+      "equipment": "Sled"
+    },
+    {
+      "id": "step-up",
+      "name": "Box Step-Up",
+      "aliases": ["Uppsteg", "Uppsteg (61cm)", "Step-up", "Box step-up"],
+      "primaryMuscles": ["Quads"],
+      "secondaryMuscles": ["Glutes"],
+      "equipment": "Bodyweight"
+    },
+    {
+      "id": "back-squat",
+      "name": "Back Squat",
+      "aliases": ["Squat", "BB squat", "Barbell squat", "Knäböj"],
+      "primaryMuscles": ["Quads"],
+      "secondaryMuscles": ["Glutes", "Hamstrings", "Core"],
+      "equipment": "Barbell"
+    },
+    {
+      "id": "leg-press",
+      "name": "Leg Press",
+      "aliases": ["Benpress maskin", "Benpress", "45 deg leg press", "Machine leg press"],
+      "primaryMuscles": ["Quads"],
+      "secondaryMuscles": ["Glutes"],
+      "equipment": "Machine"
+    },
+    {
+      "id": "romanian-deadlift",
+      "name": "Romanian Deadlift",
+      "aliases": ["RDL", "DB RDL", "Stiff leg deadlift", "Rumänska marklyft"],
+      "primaryMuscles": ["Hamstrings"],
+      "secondaryMuscles": ["Glutes", "Back"],
+      "equipment": "Barbell"
+    },
+    {
+      "id": "leg-curl",
+      "name": "Leg Curl",
+      "aliases": ["Seated leg curl", "Lying leg curl", "Hamstring curl"],
+      "primaryMuscles": ["Hamstrings"],
+      "secondaryMuscles": [],
+      "equipment": "Machine"
+    },
+    {
+      "id": "adductor",
+      "name": "Adductor",
+      "aliases": ["Adductor", "Hip adductor", "Adduktor"],
+      "primaryMuscles": ["Adductors"],
+      "secondaryMuscles": [],
+      "equipment": "Machine"
+    },
+    {
+      "id": "abductor",
+      "name": "Abductor",
+      "aliases": ["Abductor", "Hip abductor", "Abduktor"],
+      "primaryMuscles": ["Abductors"],
+      "secondaryMuscles": ["Glutes"],
+      "equipment": "Machine"
+    },
+    {
+      "id": "calf-press",
+      "name": "Calf Press",
+      "aliases": ["Calf press", "Standing calf raise", "Calf raise", "Machine calf raise", "Vadpress"],
+      "primaryMuscles": ["Calves"],
+      "secondaryMuscles": [],
+      "equipment": "Machine"
+    },
+    {
+      "id": "rope-hammer-curl",
+      "name": "Rope Hammer Curl",
+      "aliases": ["Rope hammer", "Cable hammer curl"],
+      "primaryMuscles": ["Biceps"],
+      "secondaryMuscles": [],
+      "equipment": "Cable"
+    },
+    {
+      "id": "clown-curl",
+      "name": "Clown Curl",
+      "aliases": ["Clown curl", "Incline bench curl"],
+      "primaryMuscles": ["Biceps"],
+      "secondaryMuscles": [],
+      "equipment": "Dumbbell"
+    },
+    {
+      "id": "preacher-curl",
+      "name": "Preacher Curl",
+      "aliases": ["Preacher curl", "Preacher"],
+      "primaryMuscles": ["Biceps"],
+      "secondaryMuscles": [],
+      "equipment": "Dumbbell"
+    },
+    {
+      "id": "db-curl",
+      "name": "DB Curl",
+      "aliases": ["DB curl", "Dumbbell curl", "Bicep curl"],
+      "primaryMuscles": ["Biceps"],
+      "secondaryMuscles": [],
+      "equipment": "Dumbbell"
+    },
+    {
+      "id": "barbell-curl",
+      "name": "Barbell Curl",
+      "aliases": ["EZ bar curl", "BB curl"],
+      "primaryMuscles": ["Biceps"],
+      "secondaryMuscles": [],
+      "equipment": "Barbell"
+    },
+    {
+      "id": "tricep-rope-pushdown",
+      "name": "Tricep Rope Pushdown",
+      "aliases": ["Tri rope pushdown", "Rope tri push", "Rope tri", "Tri rope", "Tricep pushdown", "Rope pushdown", "Cable pushdown"],
+      "primaryMuscles": ["Triceps"],
+      "secondaryMuscles": [],
+      "equipment": "Cable"
+    },
+    {
+      "id": "single-arm-tricep-pushdown",
+      "name": "Single-Arm Cable Tricep Pushdown",
+      "aliases": ["1H Tri ext", "Tri 1H push", "Tri pulldown 1H", "Single-arm tricep pushdown"],
+      "primaryMuscles": ["Triceps"],
+      "secondaryMuscles": [],
+      "equipment": "Cable"
+    },
+    {
+      "id": "french-press",
+      "name": "French Press",
+      "aliases": ["French press", "Overhead tricep extension"],
+      "primaryMuscles": ["Triceps"],
+      "secondaryMuscles": [],
+      "equipment": "EZ-Bar"
+    },
+    {
+      "id": "skullcrusher",
+      "name": "Skullcrusher",
+      "aliases": ["Skullcrusher", "Skullcrushers", "Lying tricep extension"],
+      "primaryMuscles": ["Triceps"],
+      "secondaryMuscles": [],
+      "equipment": "EZ-Bar"
+    },
+    {
+      "id": "rope-ab",
+      "name": "Cable Rope Crunch",
+      "aliases": ["Rope ab", "Rope Abs", "Cable crunch", "Ab crunch"],
+      "primaryMuscles": ["Core"],
+      "secondaryMuscles": [],
+      "equipment": "Cable"
+    },
+    {
+      "id": "hanging-leg-raise",
+      "name": "Leg Raise",
+      "aliases": ["Leg raise", "Hanging leg raise"],
+      "primaryMuscles": ["Core"],
+      "secondaryMuscles": [],
+      "equipment": "Bodyweight"
+    }
+  ]
+}

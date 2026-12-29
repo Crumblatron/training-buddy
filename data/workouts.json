@@ -1,0 +1,1495 @@
+{
+  "unit": "kg",
+  "sampleData": false,
+  "workouts": [
+    {
+      "id": "2026-10-23",
+      "date": "2026-10-23",
+      "title": "Ben",
+      "exercises": [
+        {
+          "exerciseId": "t-bar-squat",
+          "name": "T-bar squat",
+          "sets": [
+            { "reps": 11, "weight": 70 },
+            { "reps": 10, "weight": 80 },
+            { "reps": 8, "weight": 85 },
+            {
+              "reps": 7,
+              "weight": 85,
+              "dropSets": [{ "reps": 8, "weight": 40 }]
+            }
+          ]
+        },
+        {
+          "exerciseId": "romanian-deadlift",
+          "name": "RDL",
+          "sets": [
+            { "reps": 10, "weight": 100 },
+            { "reps": 10, "weight": 110 },
+            { "reps": 9, "weight": 120 }
+          ]
+        },
+        {
+          "exerciseId": "calf-press",
+          "name": "Calf press",
+          "sets": [
+            { "reps": 22, "weight": 0 },
+            { "reps": 19, "weight": 0 },
+            { "reps": 16, "weight": 0 }
+          ]
+        },
+        {
+          "exerciseId": "adductor",
+          "name": "Adductor",
+          "sets": [
+            { "reps": 17, "weight": 41 },
+            { "reps": 12, "partials": 1, "weight": 45 },
+            { "reps": 10, "weight": 45 }
+          ]
+        },
+        {
+          "exerciseId": "abductor",
+          "name": "Abductor",
+          "sets": [
+            { "reps": 17, "weight": 50 },
+            { "reps": 14, "weight": 54 },
+            { "reps": 12, "weight": 54 }
+          ]
+        },
+        {
+          "exerciseId": "cbum-lunges",
+          "name": "Cbum utfall",
+          "sets": [
+            { "reps": 10, "weight": 17.5 },
+            { "reps": 10, "weight": 17.5 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-10-25",
+      "date": "2026-10-25",
+      "title": "Armar",
+      "exercises": [
+        {
+          "exerciseId": "tricep-rope-pushdown",
+          "name": "Tri rope pushdown",
+          "sets": [
+            { "reps": 15, "weight": 27 },
+            { "reps": 12, "partials": 1, "weight": 27 },
+            { "reps": 11, "weight": 27 }
+          ]
+        },
+        {
+          "exerciseId": "rope-hammer-curl",
+          "name": "Rope hammer",
+          "sets": [
+            { "reps": 15, "weight": 27 },
+            { "reps": 12, "partials": 1, "weight": 27 },
+            { "reps": 11, "weight": 27 }
+          ]
+        },
+        {
+          "exerciseId": "clown-curl",
+          "name": "Clown curl",
+          "sets": [
+            { "reps": 13, "weight": 12.5 },
+            { "reps": 12, "weight": 12.5 },
+            { "reps": 8, "partials": 4, "weight": 15 }
+          ]
+        },
+        {
+          "exerciseId": "french-press",
+          "name": "French press",
+          "sets": [
+            { "reps": 15, "partials": 1, "weight": 30 },
+            { "reps": 13, "partials": 3, "weight": 32 },
+            { "reps": 10, "partials": 5, "weight": 32 }
+          ]
+        },
+        {
+          "exerciseId": "face-pull",
+          "name": "Facepulls",
+          "sets": [
+            { "reps": 13, "partials": 1, "weight": 36 },
+            { "reps": 14, "weight": 36 },
+            { "reps": 12, "weight": 36 }
+          ]
+        },
+        {
+          "exerciseId": "rope-ab",
+          "name": "Rope ab",
+          "sets": [
+            { "reps": 19, "weight": 40.5 },
+            { "reps": 18, "weight": 40.5 },
+            { "reps": 15, "weight": 40.5 }
+          ]
+        },
+        {
+          "exerciseId": "preacher-curl",
+          "name": "Preacher curl",
+          "comment": "På bänk",
+          "sets": [
+            { "reps": 13, "weight": 12.5 },
+            { "reps": 7, "weight": 15 },
+            { "reps": 9, "weight": 12.5 }
+          ]
+        },
+        {
+          "exerciseId": "skullcrusher",
+          "name": "Skullcrusher",
+          "comment": "På bänk · Bra",
+          "sets": [
+            { "reps": 15, "weight": 30 },
+            { "reps": 12, "partials": 1, "weight": 30 },
+            { "reps": 11, "partials": 3, "weight": 30 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-10-26",
+      "date": "2026-10-26",
+      "title": "Bröst/axlar",
+      "exercises": [
+        {
+          "exerciseId": "incline-db-press",
+          "name": "Incline DB",
+          "sets": [
+            { "reps": 10, "weight": 32.5 },
+            { "reps": 8, "weight": 37.5 },
+            { "reps": 5, "partials": 1, "weight": 37.5 },
+            { "reps": 7, "partials": 1, "weight": 32.5 }
+          ]
+        },
+        {
+          "exerciseId": "db-shoulder-press",
+          "name": "DB Shoulder",
+          "sets": [
+            { "reps": 8, "weight": 20 },
+            { "reps": 8, "partials": 1, "weight": 20 },
+            { "reps": 10, "weight": 20 }
+          ]
+        },
+        {
+          "exerciseId": "calf-press",
+          "name": "Calf press",
+          "sets": [
+            { "reps": 14, "weight": 100 },
+            { "reps": 11, "partials": 1, "weight": 100 },
+            { "reps": 12, "weight": 100 }
+          ]
+        },
+        {
+          "exerciseId": "bench-press",
+          "name": "Bänk",
+          "comment": "helt slut",
+          "sets": [
+            { "reps": 10, "weight": 80 },
+            { "reps": 7, "partials": 1, "weight": 85 },
+            { "reps": 4, "weight": 80 }
+          ]
+        },
+        {
+          "exerciseId": "cable-lateral-raise",
+          "name": "Rope lat delt",
+          "comment": "Hörn",
+          "sets": [
+            { "reps": 15, "weight": 4.5 },
+            { "reps": 8, "partials": 1, "weight": 6.8 },
+            { "reps": 10, "partials": 2, "weight": 4.5 }
+          ]
+        },
+        {
+          "exerciseId": "cable-fly",
+          "name": "Hörn flyes",
+          "comment": "Hörn — pulley height 6 (set 1), 9 (sets 2–3)",
+          "sets": [
+            { "reps": 12, "partials": 1, "weight": 6.8 },
+            { "reps": 12, "partials": 1, "weight": 6.8 },
+            { "reps": 7, "partials": 3, "weight": 6.8 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-10-28",
+      "date": "2026-10-28",
+      "title": "Rygg",
+      "gym": "Mjärdevi",
+      "exercises": [
+        {
+          "exerciseId": "pullup",
+          "name": "Pullup",
+          "sets": [
+            { "reps": 10, "weight": 0 },
+            { "reps": 10, "weight": 10 },
+            { "reps": 8, "partials": 1, "weight": 12.5 },
+            { "reps": 7, "partials": 2, "weight": 15 }
+          ]
+        },
+        {
+          "exerciseId": "machine-row",
+          "name": "Machine row",
+          "sets": [
+            { "reps": 11, "weight": 80 },
+            { "reps": 8, "partials": 1, "weight": 90 },
+            { "reps": 9, "partials": 1, "weight": 90 }
+          ]
+        },
+        {
+          "exerciseId": "hanging-leg-raise",
+          "name": "Leg raise",
+          "sets": [
+            { "reps": 18, "weight": 0 },
+            { "reps": 20, "weight": 0 },
+            { "reps": 15, "weight": 0 }
+          ]
+        },
+        {
+          "exerciseId": "rear-delt-fly-db",
+          "name": "Rear delt fly/DB",
+          "sets": [
+            { "reps": 12, "weight": 10 },
+            { "reps": 12, "weight": 10 },
+            { "reps": 10, "partials": 2, "weight": 12.5 }
+          ]
+        },
+        {
+          "exerciseId": "db-curl",
+          "name": "DB curl",
+          "sets": [
+            { "reps": 12, "weight": 17.5 },
+            { "reps": 10, "weight": 17.5 },
+            { "reps": 10, "weight": 17.5 }
+          ]
+        },
+        {
+          "exerciseId": "dorian-deadlift",
+          "name": "Dorian deadlift",
+          "comment": "Hets",
+          "sets": [
+            { "reps": 10, "weight": 120 },
+            { "reps": 7, "weight": 140 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-10-30",
+      "date": "2026-10-30",
+      "title": "Ben",
+      "exercises": [
+        {
+          "exerciseId": "t-bar-squat",
+          "name": "T-bar squat",
+          "sets": [
+            { "reps": 10, "weight": 70 },
+            { "reps": 10, "weight": 80 },
+            { "reps": 7, "weight": 85 },
+            {
+              "reps": 7,
+              "weight": 85,
+              "dropSets": [{ "reps": 8, "weight": 40 }]
+            }
+          ]
+        },
+        {
+          "exerciseId": "romanian-deadlift",
+          "name": "RDL",
+          "sets": [
+            { "reps": 10, "weight": 100 },
+            { "reps": 10, "weight": 110 },
+            { "reps": 8, "weight": 120 }
+          ]
+        },
+        {
+          "exerciseId": "calf-press",
+          "name": "Calf press",
+          "sets": [
+            { "reps": 21, "weight": 0 },
+            { "reps": 18, "weight": 0 }
+          ]
+        },
+        {
+          "exerciseId": "adductor",
+          "name": "Adductor",
+          "sets": [
+            { "reps": 15, "weight": 41 },
+            { "reps": 11, "weight": 45 },
+            { "reps": 10, "weight": 45 }
+          ]
+        },
+        {
+          "exerciseId": "abductor",
+          "name": "Abductor",
+          "sets": [
+            { "reps": 15, "weight": 50 },
+            { "reps": 11, "weight": 54 },
+            { "reps": 12, "weight": 54 }
+          ]
+        },
+        {
+          "exerciseId": "cbum-lunges",
+          "name": "Cbum utfall",
+          "comment": "Ont i höger",
+          "sets": [
+            { "reps": 10, "weight": 17.5 },
+            { "reps": 7, "weight": 17.5 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-11-08",
+      "date": "2026-11-08",
+      "title": "Armar",
+      "gym": "Mjärdevi",
+      "comment": "1 vecka sjuk",
+      "exercises": [
+        {
+          "exerciseId": "rope-hammer-curl",
+          "name": "Rope hammer",
+          "sets": [
+            {
+              "reps": 3,
+              "weight": 70,
+              "dropSets": [{ "reps": 4, "weight": 60 }]
+            },
+            { "reps": 9, "weight": 60 },
+            { "reps": 10, "weight": 55 }
+          ]
+        },
+        {
+          "exerciseId": "tricep-rope-pushdown",
+          "name": "Rope tri push",
+          "sets": [
+            { "reps": 9, "weight": 70 },
+            { "reps": 11, "weight": 60 },
+            { "reps": 12, "weight": 55 }
+          ]
+        },
+        {
+          "exerciseId": "clown-curl",
+          "name": "Clown curl",
+          "sets": [
+            { "reps": 12, "weight": 12.5 },
+            { "reps": 12, "weight": 12.5 },
+            { "reps": 8, "weight": 15 }
+          ]
+        },
+        {
+          "exerciseId": "french-press",
+          "name": "French press",
+          "sets": [
+            { "reps": 15, "weight": 30 },
+            { "reps": 11, "partials": 3, "weight": 30 },
+            { "reps": 10, "partials": 8, "weight": 30 }
+          ]
+        },
+        {
+          "exerciseId": "face-pull",
+          "name": "Facepulls",
+          "sets": [
+            { "reps": 20, "weight": 40 },
+            { "reps": 15, "weight": 55 },
+            { "reps": 14, "partials": 1, "weight": 60 }
+          ]
+        },
+        {
+          "exerciseId": "rope-ab",
+          "name": "Rope Abs",
+          "sets": [
+            { "reps": 22, "weight": 60 },
+            { "reps": 20, "weight": 65 },
+            { "reps": 18, "weight": 70 }
+          ]
+        },
+        {
+          "exerciseId": "preacher-curl",
+          "name": "Preacher",
+          "comment": "Squeeze",
+          "sets": [
+            { "reps": 12, "weight": 12.5 },
+            { "reps": 12, "weight": 12.5 },
+            { "reps": 10, "weight": 12.5 }
+          ]
+        },
+        {
+          "exerciseId": "skullcrusher",
+          "name": "Skullcrusher",
+          "sets": [
+            { "reps": 11, "weight": 30 },
+            { "reps": 9, "partials": 5, "weight": 30 },
+            { "reps": 9, "partials": 2, "weight": 30 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-11-10",
+      "date": "2026-11-10",
+      "title": "Bröst/Axlar",
+      "exercises": [
+        {
+          "exerciseId": "incline-db-press",
+          "name": "Incline DB",
+          "comment": "Lagom lutning",
+          "sets": [
+            { "reps": 11, "weight": 30 },
+            { "reps": 8, "weight": 35 },
+            { "reps": 7, "weight": 35 },
+            { "reps": 6, "partials": 1, "weight": 35 }
+          ]
+        },
+        {
+          "exerciseId": "db-shoulder-press",
+          "name": "DB Shoulder",
+          "sets": [
+            { "reps": 10, "weight": 20 },
+            { "reps": 10, "weight": 20 },
+            { "reps": 10, "partials": 1, "weight": 20 }
+          ]
+        },
+        {
+          "exerciseId": "calf-press",
+          "name": "Calf press",
+          "sets": [
+            { "reps": 18, "weight": 0 },
+            { "reps": 19, "weight": 0 },
+            { "reps": 17, "weight": 0 }
+          ]
+        },
+        {
+          "exerciseId": "bench-press",
+          "name": "Bänk",
+          "sets": [
+            { "reps": 8, "weight": 80 },
+            { "reps": 6, "weight": 80 },
+            { "reps": 8, "weight": 60 }
+          ]
+        },
+        {
+          "exerciseId": "cable-lateral-raise",
+          "name": "Lat delt",
+          "sets": [
+            { "reps": 15, "weight": 6.8 },
+            { "reps": 14, "weight": 6.8 },
+            { "reps": 13, "weight": 6.8 }
+          ]
+        },
+        {
+          "exerciseId": "pec-deck",
+          "name": "Pec dec",
+          "sets": [
+            { "reps": 15, "weight": 66 },
+            { "reps": 8, "partials": 2, "weight": 66 },
+            { "reps": 7, "partials": 1, "weight": 66 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-11-11",
+      "date": "2026-11-11",
+      "title": "Rygg",
+      "exercises": [
+        {
+          "exerciseId": "lat-pulldown",
+          "name": "Latsdrag",
+          "comment": "V-handtag",
+          "sets": [
+            { "reps": 10, "weight": 59 },
+            { "reps": 10, "weight": 66 },
+            { "reps": 7, "partials": 1, "weight": 73 }
+          ]
+        },
+        {
+          "exerciseId": "barbell-row",
+          "name": "BB row",
+          "sets": [
+            { "reps": 10, "weight": 80 },
+            { "reps": 10, "weight": 85 },
+            { "reps": 8, "weight": 90 }
+          ]
+        },
+        {
+          "exerciseId": "hanging-leg-raise",
+          "name": "Leg raise",
+          "sets": [
+            { "reps": 21, "weight": 0 },
+            { "reps": 20, "weight": 0 },
+            { "reps": 18, "weight": 0 }
+          ]
+        },
+        {
+          "exerciseId": "rear-delt-fly-db",
+          "name": "Rear delt DB",
+          "sets": [
+            { "reps": 16, "weight": 8 },
+            { "reps": 13, "weight": 10 }
+          ]
+        },
+        {
+          "exerciseId": "db-curl",
+          "name": "DB curl",
+          "sets": [
+            { "reps": 10, "weight": 17.5 },
+            { "reps": 10, "weight": 17.5 },
+            { "reps": 8, "weight": 17.5 }
+          ]
+        },
+        {
+          "exerciseId": "dorian-deadlift",
+          "name": "Dorian deadlift",
+          "comment": "Sets 1–2: 2+1 (2 Dorian + 1 regular deadlift pattern)",
+          "sets": [
+            { "reps": 10, "weight": 100 },
+            { "reps": 10, "weight": 120 },
+            { "reps": 10, "weight": 130 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-11-13",
+      "date": "2026-11-13",
+      "title": "Ben",
+      "exercises": [
+        {
+          "exerciseId": "t-bar-squat",
+          "name": "T-bar squat",
+          "sets": [
+            { "reps": 10, "weight": 70 },
+            { "reps": 10, "weight": 80 },
+            { "reps": 5, "weight": 90 }
+          ]
+        },
+        {
+          "exerciseId": "romanian-deadlift",
+          "name": "RDL",
+          "sets": [
+            { "reps": 10, "weight": 100 },
+            { "reps": 9, "weight": 110 },
+            { "reps": 7, "weight": 110 }
+          ]
+        },
+        {
+          "exerciseId": "calf-press",
+          "name": "Calf raise",
+          "sets": [
+            { "reps": 20, "weight": 0 },
+            { "reps": 18, "weight": 0 }
+          ]
+        },
+        {
+          "exerciseId": "adductor",
+          "name": "Adductor",
+          "sets": [
+            { "reps": 16, "weight": 41 },
+            { "reps": 12, "weight": 45 },
+            { "reps": 11, "weight": 45 }
+          ]
+        },
+        {
+          "exerciseId": "abductor",
+          "name": "Abductor",
+          "sets": [
+            { "reps": 16, "weight": 50 },
+            { "reps": 13, "weight": 54 },
+            { "reps": 14, "weight": 54 }
+          ]
+        },
+        {
+          "exerciseId": "cbum-lunges",
+          "name": "Cbum utfall",
+          "sets": [
+            { "reps": 10, "weight": 17.5 },
+            { "reps": 8, "weight": 17.5 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-11-15",
+      "date": "2026-11-15",
+      "title": "Bröst",
+      "comment": "Switch med arm",
+      "exercises": [
+        {
+          "exerciseId": "incline-db-press",
+          "name": "Incline DB",
+          "sets": [
+            { "reps": 10, "weight": 30 },
+            { "reps": 10, "weight": 35 },
+            { "reps": 7, "weight": 35 }
+          ]
+        },
+        {
+          "exerciseId": "db-shoulder-press",
+          "name": "DB Shoulder",
+          "sets": [
+            { "reps": 11, "weight": 20 },
+            { "reps": 10, "weight": 22.5 },
+            { "reps": 10, "partials": 1, "weight": 22.5 }
+          ]
+        },
+        {
+          "exerciseId": "calf-press",
+          "name": "Calf press",
+          "sets": [
+            { "reps": 21, "weight": 0 },
+            { "reps": 18, "weight": 0 },
+            { "reps": 18, "weight": 0 }
+          ]
+        },
+        {
+          "exerciseId": "bench-press",
+          "name": "Bänk",
+          "sets": [
+            { "reps": 10, "weight": 80 },
+            {
+              "reps": 5,
+              "weight": 90,
+              "dropSets": [{ "reps": 2, "weight": 80 }]
+            },
+            {
+              "reps": 4,
+              "weight": 90,
+              "dropSets": [
+                { "reps": 3, "weight": 80 },
+                { "reps": 4, "weight": 60 }
+              ]
+            }
+          ]
+        },
+        {
+          "exerciseId": "cable-lateral-raise",
+          "name": "Lat delt (Kant)",
+          "comment": "Kant · Sets 2–3 with top add-on weight (+1.1 kg eff.)",
+          "sets": [
+            { "reps": 15, "weight": 6.8 },
+            { "reps": 12, "partials": 1, "weight": 7.9 },
+            { "reps": 11, "partials": 1, "weight": 7.9 }
+          ]
+        },
+        {
+          "exerciseId": "pec-deck",
+          "name": "Pec dec",
+          "sets": [
+            { "reps": 15, "weight": 66 },
+            { "reps": 9, "partials": 1, "weight": 73 },
+            { "reps": 8, "partials": 1, "weight": 73 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-11-16",
+      "date": "2026-11-16",
+      "title": "Armar",
+      "exercises": [
+        {
+          "exerciseId": "tricep-rope-pushdown",
+          "name": "Rope tri",
+          "sets": [
+            { "reps": 15, "weight": 22 },
+            { "reps": 15, "weight": 22 },
+            { "reps": 13, "partials": 1, "weight": 27 }
+          ]
+        },
+        {
+          "exerciseId": "rope-hammer-curl",
+          "name": "Rope hammer",
+          "sets": [
+            { "reps": 15, "weight": 22 },
+            { "reps": 15, "weight": 22 },
+            { "reps": 13, "weight": 27 }
+          ]
+        },
+        {
+          "exerciseId": "clown-curl",
+          "name": "Clown curl",
+          "sets": [
+            { "reps": 10, "weight": 12.5 },
+            { "reps": 11, "weight": 12.5 },
+            { "reps": 11, "weight": 12.5 }
+          ]
+        },
+        {
+          "exerciseId": "french-press",
+          "name": "French press",
+          "sets": [
+            { "reps": 15, "weight": 25 },
+            { "reps": 10, "weight": 30 },
+            { "reps": 9, "partials": 5, "weight": 30 }
+          ]
+        },
+        {
+          "exerciseId": "face-pull",
+          "name": "Facepulls",
+          "sets": [
+            { "reps": 13, "weight": 36 },
+            { "reps": 11, "partials": 1, "weight": 36 },
+            { "reps": 9, "weight": 36 }
+          ]
+        },
+        {
+          "exerciseId": "rope-ab",
+          "name": "Rope Ab",
+          "sets": [
+            { "reps": 18, "weight": 40.5 },
+            { "reps": 17, "weight": 38 },
+            { "reps": 13, "weight": 38 }
+          ]
+        },
+        {
+          "exerciseId": "preacher-curl",
+          "name": "Preacher",
+          "sets": [
+            { "reps": 11, "weight": 15 },
+            { "reps": 11, "weight": 15 },
+            { "reps": 10, "weight": 15 }
+          ]
+        },
+        {
+          "exerciseId": "skullcrusher",
+          "name": "Skullcrusher",
+          "sets": [
+            { "reps": 10, "weight": 30 },
+            { "reps": 10, "weight": 30 },
+            { "reps": 12, "weight": 25 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-11-19",
+      "date": "2026-11-19",
+      "title": "Rygg",
+      "exercises": [
+        {
+          "exerciseId": "pullup",
+          "name": "Pullups",
+          "sets": [
+            { "reps": 10, "weight": 0 },
+            { "reps": 8, "weight": 10 },
+            { "reps": 7, "weight": 10 },
+            {
+              "reps": 6,
+              "partials": 1,
+              "weight": 10,
+              "dropSets": [{ "reps": 2, "weight": 0 }]
+            }
+          ]
+        },
+        {
+          "exerciseId": "barbell-row",
+          "name": "BB row",
+          "sets": [
+            { "reps": 10, "weight": 80 },
+            { "reps": 10, "weight": 85 },
+            { "reps": 10, "weight": 90 }
+          ]
+        },
+        {
+          "exerciseId": "hanging-leg-raise",
+          "name": "Leg raise",
+          "sets": [
+            { "reps": 21, "weight": 0 },
+            { "reps": 20, "weight": 0 },
+            { "reps": 20, "weight": 0 }
+          ]
+        },
+        {
+          "exerciseId": "rear-delt-fly-db",
+          "name": "Rear delt",
+          "sets": [
+            { "reps": 14, "weight": 10 },
+            { "reps": 11, "weight": 12.5 },
+            { "reps": 11, "weight": 12.5 }
+          ]
+        },
+        {
+          "exerciseId": "db-curl",
+          "name": "DB curl",
+          "sets": [
+            { "reps": 11, "weight": 17.5 },
+            { "reps": 8, "weight": 17.5 },
+            { "reps": 8, "weight": 17.5 }
+          ]
+        },
+        {
+          "exerciseId": "dorian-deadlift",
+          "name": "Dorian deadlift",
+          "comment": "Sets 1–2: 2+1 (2 Dorian + 1 regular deadlift pattern)",
+          "sets": [
+            { "reps": 10, "weight": 110 },
+            { "reps": 10, "weight": 120 },
+            { "reps": 10, "weight": 130 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-11-20",
+      "date": "2026-11-20",
+      "title": "Ben",
+      "exercises": [
+        {
+          "exerciseId": "t-bar-squat",
+          "name": "T-bar squat",
+          "comment": "långsamma",
+          "sets": [
+            { "reps": 10, "weight": 70 },
+            { "reps": 9, "weight": 80 },
+            { "reps": 5, "weight": 90 }
+          ]
+        },
+        {
+          "exerciseId": "romanian-deadlift",
+          "name": "RDL",
+          "comment": "Känns rygg dag innan",
+          "sets": [
+            { "reps": 10, "weight": 100 },
+            { "reps": 8, "weight": 120 },
+            { "reps": 6, "weight": 120 }
+          ]
+        },
+        {
+          "exerciseId": "calf-press",
+          "name": "Calf raise",
+          "sets": [
+            { "reps": 20, "weight": 0 },
+            { "reps": 20, "weight": 0 },
+            { "reps": 23, "weight": 0 }
+          ]
+        },
+        {
+          "exerciseId": "adductor",
+          "name": "Adductor",
+          "sets": [
+            { "reps": 15, "weight": 41 },
+            { "reps": 10, "partials": 1, "weight": 45 },
+            { "reps": 11, "weight": 45 }
+          ]
+        },
+        {
+          "exerciseId": "abductor",
+          "name": "Abductor",
+          "sets": [
+            { "reps": 15, "weight": 50 },
+            { "reps": 15, "weight": 54 },
+            { "reps": 15, "weight": 54 }
+          ]
+        },
+        {
+          "exerciseId": "cbum-lunges",
+          "name": "Cbum",
+          "sets": [
+            { "reps": 10, "weight": 17.5 },
+            { "reps": 11, "weight": 17.5 },
+            { "reps": 10, "weight": 17.5 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-11-22",
+      "date": "2026-11-22",
+      "title": "Bröst",
+      "exercises": [
+        {
+          "exerciseId": "incline-db-press",
+          "name": "Incline DB",
+          "sets": [
+            { "reps": 11, "weight": 30 },
+            { "reps": 10, "weight": 35 },
+            { "reps": 7, "partials": 1, "weight": 37.5 }
+          ]
+        },
+        {
+          "exerciseId": "db-shoulder-press",
+          "name": "DB Shoulder",
+          "sets": [
+            { "reps": 10, "weight": 20 },
+            { "reps": 10, "weight": 22.5 },
+            { "reps": 8, "partials": 1, "weight": 22.5 }
+          ]
+        },
+        {
+          "exerciseId": "calf-press",
+          "name": "Calf press",
+          "sets": [
+            { "reps": 21, "weight": 0 },
+            { "reps": 20, "weight": 0 },
+            { "reps": 19, "weight": 0 }
+          ]
+        },
+        {
+          "exerciseId": "bench-press",
+          "name": "Bänk",
+          "sets": [
+            { "reps": 9, "weight": 80 },
+            { "reps": 6, "weight": 90 },
+            {
+              "reps": 5,
+              "weight": 90,
+              "dropSets": [
+                { "reps": 3, "weight": 80 },
+                { "reps": 4, "weight": 60 }
+              ]
+            }
+          ]
+        },
+        {
+          "exerciseId": "cable-lateral-raise",
+          "name": "Lat delt",
+          "comment": "Set 2 with top add-on weight (+1.1 kg eff.)",
+          "sets": [
+            { "reps": 15, "weight": 6.8 },
+            { "reps": 6, "partials": 1, "weight": 7.9 },
+            { "reps": 10, "partials": 1, "weight": 6.8 }
+          ]
+        },
+        {
+          "exerciseId": "single-arm-tricep-pushdown",
+          "name": "1H Tri ext",
+          "comment": "Set 2 with top add-on weight (+1.1 kg eff.)",
+          "sets": [
+            { "reps": 12, "weight": 6.8 },
+            { "reps": 8, "weight": 7.9 },
+            { "reps": 11, "weight": 6.8 }
+          ]
+        },
+        {
+          "exerciseId": "pec-deck",
+          "name": "Pec dec",
+          "sets": [
+            { "reps": 15, "weight": 66 },
+            { "reps": 8, "partials": 2, "weight": 66 },
+            { "reps": 8, "partials": 1, "weight": 66 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-11-23",
+      "date": "2026-11-23",
+      "title": "Armar",
+      "exercises": [
+        {
+          "exerciseId": "tricep-rope-pushdown",
+          "name": "Rope tri",
+          "sets": [
+            { "reps": 15, "weight": 22.5 },
+            { "reps": 13, "weight": 24.8 },
+            { "reps": 13, "weight": 24.8 }
+          ]
+        },
+        {
+          "exerciseId": "rope-hammer-curl",
+          "name": "Rope hammer",
+          "sets": [
+            { "reps": 15, "weight": 22.5 },
+            { "reps": 13, "weight": 24.8 },
+            { "reps": 10, "weight": 24.8 }
+          ]
+        },
+        {
+          "exerciseId": "clown-curl",
+          "name": "Clown curl",
+          "sets": [
+            { "reps": 9, "weight": 12.5 },
+            { "reps": 10, "weight": 12.5 },
+            { "reps": 9, "weight": 12.5 }
+          ]
+        },
+        {
+          "exerciseId": "french-press",
+          "name": "French press",
+          "sets": [
+            { "reps": 15, "weight": 25 },
+            { "reps": 12, "weight": 30 }
+          ]
+        },
+        {
+          "exerciseId": "face-pull",
+          "name": "Facepulls",
+          "sets": [
+            { "reps": 15, "weight": 36 },
+            { "reps": 11, "weight": 36 },
+            { "reps": 10, "weight": 36 }
+          ]
+        },
+        {
+          "exerciseId": "rope-ab",
+          "name": "Rope Abs",
+          "sets": [
+            { "reps": 16, "weight": 38 },
+            { "reps": 15, "weight": 38 },
+            { "reps": 13, "weight": 38 }
+          ]
+        },
+        {
+          "exerciseId": "preacher-curl",
+          "name": "Preacher",
+          "comment": "Bänk · Supersnabba",
+          "sets": [
+            { "reps": 13, "weight": 12.5 },
+            { "reps": 7, "weight": 15 },
+            { "reps": 7, "weight": 15 }
+          ]
+        },
+        {
+          "exerciseId": "skullcrusher",
+          "name": "Skullcrusher",
+          "comment": "Bänk · Supersnabba",
+          "sets": [
+            { "reps": 10, "weight": 30 },
+            { "reps": 8, "weight": 30 },
+            { "reps": 5, "weight": 30 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-11-25",
+      "date": "2026-11-25",
+      "title": "Rygg",
+      "exercises": [
+        {
+          "exerciseId": "pullup",
+          "name": "Pullups",
+          "sets": [
+            { "reps": 9, "partials": 1, "weight": 10 },
+            { "reps": 7, "partials": 1, "weight": 10 },
+            {
+              "reps": 6,
+              "partials": 2,
+              "weight": 10,
+              "dropSets": [{ "reps": 2, "weight": 0 }]
+            }
+          ]
+        },
+        {
+          "exerciseId": "barbell-row",
+          "name": "BB row",
+          "sets": [
+            { "reps": 10, "weight": 80 },
+            { "reps": 10, "weight": 85 },
+            { "reps": 10, "weight": 90 }
+          ]
+        },
+        {
+          "exerciseId": "hanging-leg-raise",
+          "name": "Leg raise",
+          "sets": [
+            { "reps": 20, "weight": 0 },
+            { "reps": 20, "weight": 0 },
+            { "reps": 20, "weight": 0 }
+          ]
+        },
+        {
+          "exerciseId": "rear-delt-fly-db",
+          "name": "Rear delt",
+          "sets": [
+            { "reps": 12, "weight": 12.5 },
+            { "reps": 10, "weight": 12.5 },
+            { "reps": 9, "weight": 12.5 }
+          ]
+        },
+        {
+          "exerciseId": "db-curl",
+          "name": "DB curl",
+          "sets": [
+            { "reps": 12, "weight": 17.5 },
+            { "reps": 10, "weight": 17.5 },
+            { "reps": 8, "weight": 17.5 }
+          ]
+        },
+        {
+          "exerciseId": "dorian-deadlift",
+          "name": "Dorian deadlift",
+          "comment": "Sets 1–2: 2+1 (2 Dorian + 1 regular deadlift pattern)",
+          "sets": [
+            { "reps": 10, "weight": 110 },
+            { "reps": 10, "weight": 120 },
+            { "reps": 10, "weight": 130 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06",
+      "date": "2026-12-06",
+      "title": "Bröst",
+      "comment": "Efter sjuk",
+      "exercises": [
+        {
+          "exerciseId": "incline-db-press",
+          "name": "Incline DB",
+          "sets": [
+            { "reps": 11, "weight": 30 },
+            { "reps": 9, "weight": 35 },
+            { "reps": 7, "weight": 35 }
+          ]
+        },
+        {
+          "exerciseId": "db-shoulder-press",
+          "name": "DB Shoulder",
+          "comment": "Stel i axlarna",
+          "sets": [
+            { "reps": 10, "weight": 17.5 },
+            { "reps": 12, "weight": 17.5 },
+            { "reps": 10, "weight": 20 }
+          ]
+        },
+        {
+          "exerciseId": "calf-press",
+          "name": "Calf press",
+          "sets": [
+            { "reps": 19, "weight": 0 },
+            { "reps": 18, "weight": 0 },
+            { "reps": 17, "weight": 0 }
+          ]
+        },
+        {
+          "exerciseId": "bench-press",
+          "name": "Bänk",
+          "sets": [
+            { "reps": 10, "weight": 80 },
+            { "reps": 6, "weight": 90 },
+            { "reps": 4, "weight": 90 }
+          ]
+        },
+        {
+          "exerciseId": "cable-lateral-raise",
+          "name": "Lat raise",
+          "comment": "With top add-on weight (+1.1 kg eff.)",
+          "sets": [
+            { "reps": 15, "weight": 7.9 },
+            { "reps": 15, "weight": 7.9 },
+            { "reps": 12, "weight": 7.9 }
+          ]
+        },
+        {
+          "exerciseId": "single-arm-tricep-pushdown",
+          "name": "Tri 1H push",
+          "comment": "With top add-on weight (+1.1 kg eff.)",
+          "sets": [
+            { "reps": 15, "weight": 7.9 },
+            { "reps": 12, "weight": 7.9 },
+            { "reps": 12, "weight": 7.9 }
+          ]
+        },
+        {
+          "exerciseId": "db-fly",
+          "name": "DB fly",
+          "sets": [
+            { "reps": 20, "weight": 12.5 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-07",
+      "date": "2026-12-07",
+      "title": "Armar",
+      "exercises": [
+        {
+          "exerciseId": "tricep-rope-pushdown",
+          "name": "Rope tri push",
+          "sets": [
+            { "reps": 15, "weight": 22.5 },
+            { "reps": 15, "weight": 22.5 },
+            { "reps": 10, "weight": 25 }
+          ]
+        },
+        {
+          "exerciseId": "rope-hammer-curl",
+          "name": "Rope hammer",
+          "sets": [
+            { "reps": 15, "weight": 22.5 },
+            { "reps": 14, "weight": 22.5 },
+            { "reps": 9, "weight": 25 }
+          ]
+        },
+        {
+          "exerciseId": "clown-curl",
+          "name": "Clown curl",
+          "sets": [
+            { "reps": 10, "weight": 12.5 },
+            { "reps": 10, "weight": 12.5 },
+            { "reps": 10, "weight": 12.5 }
+          ]
+        },
+        {
+          "exerciseId": "french-press",
+          "name": "French press",
+          "sets": [
+            { "reps": 11, "weight": 30 },
+            { "reps": 10, "weight": 30 },
+            { "reps": 10, "weight": 30 }
+          ]
+        },
+        {
+          "exerciseId": "face-pull",
+          "name": "Facepulls",
+          "sets": [
+            { "reps": 13, "weight": 36 },
+            { "reps": 10, "weight": 36 },
+            { "reps": 16, "weight": 36 }
+          ]
+        },
+        {
+          "exerciseId": "rope-ab",
+          "name": "Rope Ab",
+          "sets": [
+            { "reps": 18, "weight": 38 },
+            { "reps": 15, "weight": 38 },
+            { "reps": 15, "weight": 38 }
+          ]
+        },
+        {
+          "exerciseId": "preacher-curl",
+          "name": "Preacher",
+          "sets": [
+            { "reps": 11, "weight": 12.5 },
+            { "reps": 10, "weight": 15 }
+          ]
+        },
+        {
+          "exerciseId": "skullcrusher",
+          "name": "Skullcrusher",
+          "sets": [
+            { "reps": 11, "weight": 30 },
+            { "reps": 10, "weight": 30 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09",
+      "date": "2026-12-09",
+      "title": "Rygg",
+      "exercises": [
+        {
+          "exerciseId": "lat-pulldown",
+          "name": "Latsdrag maskin",
+          "comment": "Maskin (brett neutralt grepp)",
+          "sets": [
+            { "reps": 9, "weight": 66 },
+            { "reps": 9, "weight": 66 },
+            { "reps": 9, "weight": 66 }
+          ]
+        },
+        {
+          "exerciseId": "barbell-row",
+          "name": "BB row",
+          "sets": [
+            { "reps": 10, "weight": 80 },
+            { "reps": 10, "weight": 85 },
+            { "reps": 8, "weight": 90 }
+          ]
+        },
+        {
+          "exerciseId": "hanging-leg-raise",
+          "name": "Leg raise",
+          "sets": [
+            { "reps": 18, "weight": 0 },
+            { "reps": 20, "weight": 0 },
+            { "reps": 18, "weight": 0 }
+          ]
+        },
+        {
+          "exerciseId": "rear-delt-fly-db",
+          "name": "Rear delt",
+          "sets": [
+            { "reps": 10, "weight": 12.5 },
+            { "reps": 9, "weight": 12.5 },
+            { "reps": 8, "weight": 12.5 }
+          ]
+        },
+        {
+          "exerciseId": "db-curl",
+          "name": "DB curl",
+          "sets": [
+            { "reps": 10, "weight": 17.5 },
+            { "reps": 9, "weight": 17.5 },
+            { "reps": 7, "weight": 17.5 }
+          ]
+        },
+        {
+          "exerciseId": "dorian-deadlift",
+          "name": "Dorian deadlift",
+          "comment": "Set 1: 2+1 (2 Dorian + 1 regular deadlift pattern) · Helt slut",
+          "sets": [
+            { "reps": 8, "weight": 110 },
+            { "reps": 8, "weight": 120 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11",
+      "date": "2026-12-11",
+      "title": "Ben",
+      "exercises": [
+        {
+          "exerciseId": "leg-press",
+          "name": "Benpress maskin",
+          "sets": [
+            { "reps": 15, "weight": 40 },
+            { "reps": 15, "weight": 80 },
+            { "reps": 15, "weight": 100 }
+          ]
+        },
+        {
+          "exerciseId": "romanian-deadlift",
+          "name": "RDL",
+          "sets": [
+            { "reps": 10, "weight": 100 },
+            { "reps": 7, "weight": 120 },
+            { "reps": 5, "weight": 120 }
+          ]
+        },
+        {
+          "exerciseId": "sled",
+          "name": "Släde",
+          "comment": "vändor",
+          "sets": [
+            { "reps": 5, "weight": 30 },
+            { "reps": 5, "weight": 50 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26",
+      "date": "2026-12-26",
+      "title": "Helkropp",
+      "comment": "Sjuk länge",
+      "exercises": [
+        {
+          "exerciseId": "incline-db-press",
+          "name": "Incline DB",
+          "comment": "Sets 1–2: 30°, set 3: mindre incline 15°",
+          "sets": [
+            { "reps": 10, "weight": 30 },
+            { "reps": 7, "weight": 30 },
+            { "reps": 10, "weight": 30 }
+          ]
+        },
+        {
+          "exerciseId": "barbell-row",
+          "name": "BB row",
+          "sets": [
+            { "reps": 12, "weight": 50 },
+            { "reps": 10, "weight": 70 },
+            { "reps": 10, "weight": 70 }
+          ]
+        },
+        {
+          "exerciseId": "hanging-leg-raise",
+          "name": "Leg raise",
+          "sets": [
+            { "reps": 20, "weight": 0 },
+            { "reps": 16, "weight": 0 },
+            { "reps": 15, "weight": 0 }
+          ]
+        },
+        {
+          "exerciseId": "cable-lateral-raise",
+          "name": "laterar delt",
+          "sets": [
+            { "reps": 15, "weight": 4.5 },
+            { "reps": 15, "weight": 4.5 },
+            { "reps": 15, "weight": 4.5 }
+          ]
+        },
+        {
+          "exerciseId": "single-arm-tricep-pushdown",
+          "name": "Tri pulldown 1H",
+          "sets": [
+            { "reps": 15, "weight": 4.5 },
+            { "reps": 15, "weight": 5.6 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28",
+      "date": "2026-12-28",
+      "title": "Rehab",
+      "exercises": [
+        {
+          "exerciseId": "tricep-rope-pushdown",
+          "name": "Tri rope",
+          "sets": [
+            { "reps": 17, "weight": 18 },
+            { "reps": 15, "weight": 20.3 },
+            { "reps": 12, "weight": 20.3 }
+          ]
+        },
+        {
+          "exerciseId": "rope-hammer-curl",
+          "name": "Rope hammer",
+          "sets": [
+            { "reps": 17, "weight": 18 },
+            { "reps": 15, "weight": 20.3 },
+            { "reps": 12, "weight": 20.3 }
+          ]
+        },
+        {
+          "exerciseId": "bench-press",
+          "name": "Bänk",
+          "sets": [
+            { "reps": 10, "partials": 2, "weight": 60 },
+            { "reps": 8, "weight": 80 },
+            { "reps": 7, "weight": 80 }
+          ]
+        },
+        {
+          "exerciseId": "clown-curl",
+          "name": "Clown curl",
+          "sets": [
+            { "reps": 11, "weight": 12.5 },
+            { "reps": 9, "weight": 12.5 },
+            { "reps": 8, "weight": 12.5 }
+          ]
+        },
+        {
+          "exerciseId": "skullcrusher",
+          "name": "Skullcrusher",
+          "sets": [
+            { "reps": 15, "weight": 20 },
+            { "reps": 12, "weight": 25 },
+            { "reps": 10, "weight": 25 }
+          ]
+        },
+        {
+          "exerciseId": "sled",
+          "name": "Släde",
+          "comment": "vändor",
+          "sets": [
+            { "reps": 2, "weight": 20 },
+            { "reps": 2, "weight": 20 },
+            { "reps": 2, "weight": 20 }
+          ]
+        },
+        {
+          "exerciseId": "step-up",
+          "name": "Uppsteg (61cm)",
+          "comment": "1 ben, 61 cm",
+          "sets": [
+            { "reps": 10, "weight": 0 },
+            { "reps": 10, "weight": 0 },
+            { "reps": 10, "weight": 0 }
+          ]
+        }
+      ]
+    }
+  ]
+}
